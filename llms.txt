@@ -1,0 +1,29 @@
+# VibeSong
+
+> VibeSong is a free web app that plays a song to match how you feel. Describe your mood in your own words, say it out loud, or add a photo, and it picks a song that fits. Creators can describe a video scene and get a matching song with a ready-to-post caption.
+
+Live at https://vibesong.vercel.app. It runs in the browser. No account and no download are needed, and it can be installed to a phone's home screen.
+
+## What it does
+
+- Mood to song: type or say how you feel, or add a photo, then press "Match my vibe". A song plays and a playlist of up to six songs builds under it, each with a one-line reason it fits.
+- Photos stay on your device. Their colours and light are read in the browser and the photo is never uploaded.
+- Daily check-in: one tap on how you feel today plays a song and keeps a streak.
+- Music captions: every song has a short caption such as "[warm, hopeful acoustic guitar]" for people who can't hear the music.
+- Share vibe card: a story-sized picture of the song and its caption to post or save.
+- Feel it: a pulse or vibration paced to the mood. Anxious moods get a slow, breathe-along pace.
+- Saved songs and recent vibes are kept in your browser.
+
+## Creator mode (free)
+
+Describe a video scene instead of a feeling, for example "golden-hour drone shot over the beach", and set the video length. Each song comes with a post description that credits the artist and a caption file (.srt) for YouTube, TikTok, CapCut or Premiere. Add the song itself from the platform's own music picker so it is licensed.
+
+## Pricing
+
+- Free: mood matching, daily check-in, and creator mode with a song matched to your scene, a post description and a caption file.
+- Creator Pro, $5 a month: AI reads the whole scene, picks 6 songs with a reason for each, and writes a music caption for every song. Cancel any time.
+
+## Good to know
+
+- VibeSong suggests music. It is not medical or mental health care.
+- Made by RxServicesSolutions. Feedback: use the "Give feedback" button in the app.
