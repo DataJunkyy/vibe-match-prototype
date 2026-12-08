@@ -309,6 +309,17 @@ function passExpiry(token) {
 }
 const proReady = () => Boolean(proStatus?.ai && pass);
 
+// Before the first AI request, say what is sent and to whom, and ask (App Store 5.1.2).
+// Saying no keeps the free keyword matching.
+const AI_OK_KEY = 'vibeSong.aiOk';
+const AI_NOTICE = "Creator Pro sends the scene you type (and the video length) to Anthropic's Claude AI to pick songs. Nothing else is sent, and VibeSong doesn't keep it. OK to send?";
+function aiAllowed() {
+  if (store.getItem(AI_OK_KEY)) return true;
+  if (!window.confirm(AI_NOTICE)) return false;
+  try { store.setItem(AI_OK_KEY, '1'); } catch { /* ignore */ }
+  return true;
+}
+
 function savePass(token) {
   pass = token || '';
   try { store.setItem(PASS_KEY, pass); } catch { /* ignore */ }
@@ -625,7 +636,7 @@ $('vibeForm').addEventListener('submit', (e) => {
   $('result').hidden = false;
   // Take keyboard and screen-reader users straight to the answer.
   $('resultHeading').focus();
-  if (creatorOn() && text && proReady()) { startAiVibe(text); return; }
+  if (creatorOn() && text && proReady() && aiAllowed()) { startAiVibe(text); return; }
   const read = (t) => (creatorOn() ? detectScene(t, detectMood) : detectMood(t));
   const result = combine(text ? read(text) : NO_TEXT);
   currentMood = result.mood;
