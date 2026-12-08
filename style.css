@@ -283,3 +283,8 @@ body { padding-bottom: 88px; }
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
 }
 .feedback-btn:hover, .feedback-btn:focus-visible { background: var(--accent-hover); }
+
+.legal-links { text-align: center; margin: 24px 0 80px; font-size: 0.85rem; }
+.legal-links a, .legal a { color: var(--accent); }
+.legal h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+.legal li { margin: 0.4rem 0; }
