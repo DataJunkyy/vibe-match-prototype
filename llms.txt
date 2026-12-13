@@ -18,6 +18,10 @@ Live at https://vibesong.vercel.app. It runs in the browser. No account and no d
 
 Describe a video scene instead of a feeling, for example "golden-hour drone shot over the beach", and set the video length. Each song comes with a post description that credits the artist and a caption file (.srt) for YouTube, TikTok, CapCut or Premiere. Add the song itself from the platform's own music picker so it is licensed.
 
+## Guides
+
+- How to pick music that matches your video's mood: https://vibesong.vercel.app/guides/music-for-video-mood.html
+
 ## Pricing
 
 - Free: mood matching, daily check-in, and creator mode with a song matched to your scene, a post description and a caption file.
