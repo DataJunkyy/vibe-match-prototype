@@ -12,3 +12,8 @@ test('the music-for-video guide exists and search engines and AI assistants can 
   assert.match(read('sitemap.xml'), /guides\/music-for-video-mood\.html/);
   assert.match(read('llms.txt'), /guides\/music-for-video-mood\.html/);
 });
+
+test('the home page links to the guide, and visits to the guide are counted', () => {
+  assert.match(read('index.html'), /href="\/guides\/music-for-video-mood\.html"/);
+  assert.match(read('guides/music-for-video-mood.html'), /src="\/_vercel\/insights\/script\.js"/);
+});
